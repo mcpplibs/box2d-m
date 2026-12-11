@@ -1,3 +1,5 @@
+> **本仓库已迁移。**它现在在 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/box2d) 中作为 `box2d` feature 统一维护（`import mcpplibs.mwrap.box2d;`）。本仓库和已发布的包保持原样，不再发布新版本。
+
 # box2d
 
 > 以 C++23 模块使用 Box2D v3——游戏用 2D 物理引擎。
