@@ -1,4 +1,5 @@
-> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/box2d) as the `box2d` feature (`import mcpplibs.mwrap.box2d;`). This repository and its published packages stay as they are and get no new releases.
+> [!WARNING]
+> This repository has moved to [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap), where [`box2d`](https://github.com/mcpplibs/mwrap/tree/main/modules/box2d) is maintained; it gets no new releases.
 
 # box2d
 

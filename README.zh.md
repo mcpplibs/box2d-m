@@ -1,4 +1,5 @@
-> **本仓库已迁移。**它现在在 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/box2d) 中作为 `box2d` feature 统一维护（`import mcpplibs.mwrap.box2d;`）。本仓库和已发布的包保持原样，不再发布新版本。
+> [!WARNING]
+> 本仓库已转移到 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap)，[`box2d`](https://github.com/mcpplibs/mwrap/tree/main/modules/box2d) 在那里维护；这里不再发布新版本。
 
 # box2d
 
